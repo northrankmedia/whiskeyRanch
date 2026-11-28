@@ -20,9 +20,8 @@
   <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/brand/favicon-180.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/bebas-neue-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lora-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="assets/gallery/thumbs/team-bartenders-duo.webp" type="image/webp" fetchpriority="high">
 
   <link rel="stylesheet" href="assets/css/styles.css">
@@ -36,6 +35,7 @@
     "url": "https://www.whiskeyranchoxford.com/",
     "telephone": "+1-844-643-3855",
     "priceRange": "$$",
+    "disambiguatingDescription": "Bar and grill at 1112 Van Buren Avenue on the Oxford Square in Oxford, Mississippi, opened in February 2025 by Backwoods Hospitality Group.",
     "servesCuisine": [
       "American",
       "Bar Food",
@@ -44,7 +44,8 @@
     "foundingDate": "2025-02",
     "parentOrganization": {
       "@type": "Organization",
-      "name": "Backwoods Hospitality Group"
+      "name": "Backwoods Hospitality Group",
+      "email": "Info@backwoodshospitalitygroup.com"
     },
     "address": {
       "@type": "PostalAddress",
@@ -132,10 +133,12 @@
       <ul class="nav-links" id="primary-nav">
         <li><a href="/">Home</a></li>
         <li><a href="menu">Menu</a></li>
+        <li><a href="whiskey">Whiskey</a></li>
         <li><a href="about" aria-current="page">Our Story</a></li>
         <li><a href="gallery">Gallery</a></li>
         <li><a href="location">Location &amp; Hours</a></li>
         <li><a href="contact">Contact</a></li>
+        <li class="nav-phone"><a href="tel:+18446433855">(844) 643-3855</a></li>
         <li><a href="menu" class="btn btn-coral">View Menu</a></li>
       </ul>
     </nav>
@@ -156,16 +159,17 @@
   <section class="section section-cream">
     <div class="container narrow text-center reveal">
       <p class="label label-on-cream">Why We're Here</p>
-      <h2>It's Right There In The Name</h2>
-      <p>We wanted to create a place that felt less like another bar and more like your favorite place out in the country: comfortable, a little rough around the edges, full of character, and always ready for a good time.</p>
+      <h2>Why Is It Called Whiskey Ranch?</h2>
+      <p>The name is the whole idea: whiskey plus ranch. We wanted a place that felt less like another bar and more like your favorite place out in the country: comfortable, a little rough around the edges, full of character, and always ready for a good time.</p>
     </div>
   </section>
 
   <section class="story-split">
     <div class="story-split-copy reveal">
       <p class="label label-on-dark">Whiskey</p>
-      <h2>The Spirit Of The Place</h2>
-      <p style="color:var(--color-muted-on-dark);">Good bourbon, cold drinks, live music, late nights, and the stories that somehow get better every time they're told.</p>
+      <h2>What Does The Whiskey Half Mean?</h2>
+      <p style="color:var(--color-muted-on-dark);">Good bourbon, cold drinks, live music, late nights, and the stories that somehow get better every time they're told. The bar has a full bourbon and whiskey selection, and live music plays on the Oxford Square every weekend.</p>
+      <a href="whiskey" class="btn btn-coral" style="align-self:flex-start;">Bourbon &amp; Whiskey List</a>
     </div>
     <div class="story-split-photo" style="background-image:url('assets/gallery/bar-pour-martini.jpg'); background-position: center 20%;"></div>
   </section>
@@ -174,26 +178,16 @@
     <div class="story-split-photo" style="background-image:url('assets/gallery/patio-oxford-square.jpg'); background-color:var(--color-olive); order:1;"></div>
     <div class="story-split-copy reveal" style="order:2;background:var(--color-olive);">
       <p class="label" style="color:var(--color-sage);">Ranch</p>
-      <h2>Something Bigger</h2>
-      <p style="color:var(--color-cream);opacity:0.85;">In the South, the best places have always been gathering places: somewhere friends meet, strangers become friends, and everybody feels welcome enough to pull up a chair and stay awhile.</p>
-    </div>
-  </section>
-
-  <section class="section section-cream">
-    <div class="container narrow text-center reveal">
-      <p class="label label-on-cream">Put The Two Together</p>
-      <h2>And You Get Whiskey Ranch</h2>
-      <p>There aren't any cattle to round up. But there is plenty of whiskey. Whiskey Ranch was opened in February 2025 by Backwoods Hospitality Group, right here on the Oxford Square, to add a few stories of its own.</p>
+      <h2>What Does The Ranch Half Mean?</h2>
+      <p style="color:var(--color-cream);opacity:0.85;">In the South, the best places have always been gathering places: somewhere friends meet, strangers become friends, and everybody feels welcome enough to pull up a chair and stay awhile. There aren't any cattle to round up. But there is plenty of whiskey.</p>
     </div>
   </section>
 
   <section class="section section-soft">
     <div class="container narrow text-center reveal">
       <p class="label label-on-cream">The Short History</p>
-      <h2>Opened In February 2025</h2>
-      <p>Whiskey Ranch opened in February 2025 at 1112 Van Buren Avenue in Oxford, Mississippi, on the Oxford Square. Backwoods Hospitality Group opened the bar to give the Square a place that feels like a favorite spot out in the country instead of another bar.</p>
-      <p>The name is the whole idea. The whiskey half covers good bourbon, cold drinks, live music, and late nights. The ranch half is the old Southern habit of making a gathering place, somewhere friends meet, strangers become friends, and everybody feels welcome enough to pull up a chair.</p>
-      <p>There aren't any cattle to round up, but there is a full bourbon and whiskey selection at the bar and live music every weekend on the Oxford Square. Look for the barrel out front.</p>
+      <h2>When And Where Did Whiskey Ranch Open?</h2>
+      <p>Whiskey Ranch opened in February 2025 at 1112 Van Buren Avenue on the Oxford Square in Oxford, Mississippi. Backwoods Hospitality Group opened the bar to give the Square a place that feels like a favorite spot out in the country instead of another bar. Look for the barrel out front.</p>
       <a href="menu" class="btn btn-coral">View Our Menu</a>
       <a href="location" class="btn btn-outline-cream">Hours &amp; Location</a>
     </div>
@@ -258,6 +252,7 @@
           <p class="label label-on-dark">Explore</p>
           <ul class="footer-explore">
             <li><a href="menu">Menu</a></li>
+            <li><a href="whiskey">Whiskey</a></li>
             <li><a href="about">Our Story</a></li>
             <li><a href="gallery">Gallery</a></li>
             <li><a href="location">Location &amp; Hours</a></li>

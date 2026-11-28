@@ -20,9 +20,8 @@
   <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/brand/favicon-180.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/bebas-neue-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lora-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="assets/gallery/thumbs/bar-pour-martini.webp" type="image/webp" fetchpriority="high">
 
   <link rel="stylesheet" href="assets/css/styles.css">
@@ -36,6 +35,7 @@
     "url": "https://www.whiskeyranchoxford.com/",
     "telephone": "+1-844-643-3855",
     "priceRange": "$$",
+    "disambiguatingDescription": "Bar and grill at 1112 Van Buren Avenue on the Oxford Square in Oxford, Mississippi, opened in February 2025 by Backwoods Hospitality Group.",
     "servesCuisine": [
       "American",
       "Bar Food",
@@ -44,7 +44,8 @@
     "foundingDate": "2025-02",
     "parentOrganization": {
       "@type": "Organization",
-      "name": "Backwoods Hospitality Group"
+      "name": "Backwoods Hospitality Group",
+      "email": "Info@backwoodshospitalitygroup.com"
     },
     "address": {
       "@type": "PostalAddress",
@@ -117,6 +118,26 @@
     ]
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "@id": "https://www.whiskeyranchoxford.com/contact#page",
+    "url": "https://www.whiskeyranchoxford.com/contact",
+    "name": "Contact Whiskey Ranch",
+    "mainEntity": {
+      "@type": "BarOrPub",
+      "@id": "https://www.whiskeyranchoxford.com/#business",
+      "name": "Whiskey Ranch",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+1-844-643-3855",
+        "email": "Info@backwoodshospitalitygroup.com"
+      }
+    }
+  }
+  </script>
 </head>
 <body>
 
@@ -132,10 +153,12 @@
       <ul class="nav-links" id="primary-nav">
         <li><a href="/">Home</a></li>
         <li><a href="menu">Menu</a></li>
+        <li><a href="whiskey">Whiskey</a></li>
         <li><a href="about">Our Story</a></li>
         <li><a href="gallery">Gallery</a></li>
         <li><a href="location">Location &amp; Hours</a></li>
         <li><a href="contact" aria-current="page">Contact</a></li>
+        <li class="nav-phone"><a href="tel:+18446433855">(844) 643-3855</a></li>
         <li><a href="menu" class="btn btn-coral">View Menu</a></li>
       </ul>
     </nav>
@@ -165,7 +188,7 @@
         <div class="card text-center">
           <p class="label label-on-cream">Email</p>
           <h3 style="margin:0.4em 0;font-size:1.1rem;word-break:break-word;"><a href="mailto:Info@backwoodshospitalitygroup.com">Info@backwoods<wbr>hospitalitygroup.com</a></h3>
-          <p class="mb-0" style="font-size:0.9rem;color:var(--color-muted-on-cream);">Usually within 24 hours</p>
+          <p class="mb-0" style="font-size:0.9rem;color:var(--color-muted-on-cream);">We will get back to you soon</p>
         </div>
         <div class="card text-center">
           <p class="label label-on-cream">Visit</p>
@@ -190,7 +213,7 @@
     <div class="container narrow text-center reveal">
       <p class="label label-on-cream">Send A Message</p>
       <h2>Email Us Directly</h2>
-      <p>For now, the fastest way to reach us online is by email. We typically respond within 24 hours. A booking form is on the way.</p>
+      <p>For now, the fastest way to reach us online is by email. We will get back to you soon. A booking form is on the way.</p>
       <a href="mailto:Info@backwoodshospitalitygroup.com" class="btn btn-coral">Email Whiskey Ranch</a>
     </div>
   </section>
@@ -224,6 +247,7 @@
           <p class="label label-on-dark">Explore</p>
           <ul class="footer-explore">
             <li><a href="menu">Menu</a></li>
+            <li><a href="whiskey">Whiskey</a></li>
             <li><a href="about">Our Story</a></li>
             <li><a href="gallery">Gallery</a></li>
             <li><a href="location">Location &amp; Hours</a></li>

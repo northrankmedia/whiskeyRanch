@@ -8,6 +8,37 @@
    Whiskey Ranch's; renaming is cosmetic and can wait.
    ========================================================================== */
 
+/* Self-hosted fonts (latin + latin-ext). Lora is a variable font, one file
+   per style covers weights 400-700. The "Fallback" faces are size-adjusted
+   local fonts so text does not reflow when the web font swaps in. */
+@font-face { font-family: 'Bebas Neue'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url(../fonts/bebas-neue-normal-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Bebas Neue'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url(../fonts/bebas-neue-normal-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Lora'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url(../fonts/lora-normal-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Lora'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url(../fonts/lora-normal-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Lora'; font-style: italic; font-weight: 400 700; font-display: swap;
+  src: url(../fonts/lora-italic-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Lora'; font-style: italic; font-weight: 400 700; font-display: swap;
+  src: url(../fonts/lora-italic-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: 'Bebas Neue Fallback'; src: local('Arial'); font-weight: 400;
+  size-adjust: 57.5%; ascent-override: 156.6%; descent-override: 52.2%; line-gap-override: 0%; }
+@font-face { font-family: 'Lora Fallback'; src: local('Georgia'); font-style: normal; font-weight: 400;
+  size-adjust: 103.4%; ascent-override: 97.3%; descent-override: 26.5%; line-gap-override: 0%; }
+@font-face { font-family: 'Lora Fallback'; src: local('Georgia Bold'); font-style: normal; font-weight: 700;
+  size-adjust: 103.4%; ascent-override: 97.3%; descent-override: 26.5%; line-gap-override: 0%; }
+@font-face { font-family: 'Lora Fallback'; src: local('Georgia Italic'); font-style: italic; font-weight: 400;
+  size-adjust: 103.4%; ascent-override: 97.3%; descent-override: 26.5%; line-gap-override: 0%; }
+
 :root {
   /* Colors */
   --color-burgundy: #0d2340;
@@ -31,8 +62,8 @@
   --color-border-on-cream: rgba(13, 35, 64, 0.16);
 
   /* Type */
-  --font-display: 'Bebas Neue', 'Oswald', sans-serif;
-  --font-body: 'Lora', 'Georgia', serif;
+  --font-display: 'Bebas Neue', 'Bebas Neue Fallback', 'Oswald', sans-serif;
+  --font-body: 'Lora', 'Lora Fallback', 'Georgia', serif;
 
   /* Spacing */
   --space-4: 4px;
@@ -716,7 +747,7 @@ body.lightbox-locked { overflow: hidden; }
   padding: var(--space-32);
 }
 .lightbox.open { display: flex; }
-.lightbox img { max-height: 88vh; max-width: 92vw; border-radius: var(--radius-card); }
+.lightbox img { width: auto; height: auto; max-height: 88vh; max-width: 92vw; border-radius: var(--radius-card); }
 .lightbox-close {
   position: absolute;
   top: var(--space-32);
@@ -948,3 +979,23 @@ body.lightbox-locked { overflow: hidden; }
   color: var(--color-muted-on-cream);
   background: var(--color-bone);
 }
+
+/* Header phone link: desktop only, hidden where the nav is already tight. */
+.nav-links .nav-phone { display: none; }
+@media (min-width: 1101px) {
+  .nav-links .nav-phone { display: block; }
+  .nav-links .nav-phone a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+@media (min-width: 861px) and (max-width: 1100px) {
+  .nav-links { gap: 1rem; }
+}
+@media (max-width: 860px) {
+  .nav-links .nav-phone { display: none; }
+}
+
+/* Text links in page content: 44px hit area without changing the layout. */
+main h3 > a[href^="tel:"],
+main h3 > a[href^="mailto:"] { display: inline-flex; align-items: center; min-height: 44px; }
+main p a[href^="tel:"],
+main p a[href^="mailto:"],
+main p a[href*="instagram.com"] { display: inline-block; padding: 12px 0; margin: -12px 0; }

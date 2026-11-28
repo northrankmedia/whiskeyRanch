@@ -20,9 +20,8 @@
   <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/brand/favicon-180.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/bebas-neue-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lora-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="assets/gallery/thumbs/patio-oxford-square.webp" type="image/webp" fetchpriority="high">
 
   <link rel="stylesheet" href="assets/css/styles.css">
@@ -36,6 +35,7 @@
     "url": "https://www.whiskeyranchoxford.com/",
     "telephone": "+1-844-643-3855",
     "priceRange": "$$",
+    "disambiguatingDescription": "Bar and grill at 1112 Van Buren Avenue on the Oxford Square in Oxford, Mississippi, opened in February 2025 by Backwoods Hospitality Group.",
     "servesCuisine": [
       "American",
       "Bar Food",
@@ -44,7 +44,8 @@
     "foundingDate": "2025-02",
     "parentOrganization": {
       "@type": "Organization",
-      "name": "Backwoods Hospitality Group"
+      "name": "Backwoods Hospitality Group",
+      "email": "Info@backwoodshospitalitygroup.com"
     },
     "address": {
       "@type": "PostalAddress",
@@ -204,10 +205,12 @@
       <ul class="nav-links" id="primary-nav">
         <li><a href="/">Home</a></li>
         <li><a href="menu">Menu</a></li>
+        <li><a href="whiskey">Whiskey</a></li>
         <li><a href="about">Our Story</a></li>
         <li><a href="gallery">Gallery</a></li>
         <li><a href="location" aria-current="page">Location &amp; Hours</a></li>
         <li><a href="contact">Contact</a></li>
+        <li class="nav-phone"><a href="tel:+18446433855">(844) 643-3855</a></li>
         <li><a href="menu" class="btn btn-coral">View Menu</a></li>
       </ul>
     </nav>
@@ -351,6 +354,7 @@
           <p class="label label-on-dark">Explore</p>
           <ul class="footer-explore">
             <li><a href="menu">Menu</a></li>
+            <li><a href="whiskey">Whiskey</a></li>
             <li><a href="about">Our Story</a></li>
             <li><a href="gallery">Gallery</a></li>
             <li><a href="location">Location &amp; Hours</a></li>
