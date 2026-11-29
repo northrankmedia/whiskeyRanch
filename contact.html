@@ -88,14 +88,21 @@
     ],
     "sameAs": [
       "https://www.instagram.com/whiskeyranchoxford",
-      "https://www.facebook.com/p/Whiskey-Ranch-Oxford-61575910010512/"
+      "https://www.facebook.com/p/Whiskey-Ranch-Oxford-61575910010512/",
+      "https://visitoxfordms.com/directory/whiskey-ranch/"
     ],
     "image": [
       "https://www.whiskeyranchoxford.com/assets/gallery/hero-old-fashioned-splash.jpg"
     ],
     "hasMenu": {
-      "@id": "https://www.whiskeyranchoxford.com/menu#menu"
-    }
+      "@type": "Menu",
+      "@id": "https://www.whiskeyranchoxford.com/menu#menu",
+      "name": "Whiskey Ranch Menu",
+      "url": "https://www.whiskeyranchoxford.com/menu"
+    },
+    "hasMap": "https://maps.google.com/?q=Whiskey+Ranch+1112+Van+Buren+Ave+Oxford+MS+38655",
+    "logo": "https://www.whiskeyranchoxford.com/assets/brand/whiskey-ranch-logo-800.png",
+    "slogan": "Come for a drink. Stay for the story."
   }
   </script>
   <script type="application/ld+json">
@@ -145,7 +152,7 @@
   <header class="site-header">
     <nav class="nav">
       <a href="/" class="nav-logo">
-        <img src="assets/brand/whiskey-ranch-logo-200.png" alt="Whiskey Ranch Bar &amp; Grill" width="200" height="251">
+        <picture><source srcset="assets/brand/whiskey-ranch-logo-200.webp" type="image/webp"><img src="assets/brand/whiskey-ranch-logo-200.png" alt="Whiskey Ranch Bar &amp; Grill" width="200" height="251"></picture>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
         <span></span><span></span><span></span>
@@ -204,9 +211,12 @@
       <p class="label label-on-dark">Private Parties &amp; The Band</p>
       <h2>Book Something Bigger</h2>
       <p style="color:var(--color-muted-on-dark);">Planning a private party or want to get the band booked for your event? Give us a call or send an email and we'll get it sorted.</p>
-      <a href="location" class="btn btn-coral" style="align-self:flex-start;">Location &amp; Hours</a>
+      <div class="hero-actions">
+        <a href="live-music" class="btn btn-coral">Live Music</a>
+        <a href="location" class="btn btn-outline-dark">Location &amp; Hours</a>
+      </div>
     </div>
-    <div class="story-split-photo" style="background-image:url('assets/gallery/bar-pour-martini.jpg'); background-color:var(--color-burgundy);"></div>
+    <div class="story-split-photo" style="background-image:url('assets/gallery/bar-pour-martini.jpg'); background-image:image-set(url('assets/gallery/thumbs/bar-pour-martini.webp') type('image/webp'), url('assets/gallery/bar-pour-martini.jpg') type('image/jpeg')); background-color:var(--color-burgundy);"></div>
   </section>
 
   <section class="section section-cream">
@@ -225,7 +235,7 @@
       <div class="footer-grid">
         <div>
           <a href="/" class="footer-logo">
-            <img src="assets/brand/whiskey-ranch-logo-200.png" alt="Whiskey Ranch Bar &amp; Grill" width="200" height="251" loading="lazy" decoding="async">
+            <picture><source srcset="assets/brand/whiskey-ranch-logo-200.webp" type="image/webp"><img src="assets/brand/whiskey-ranch-logo-200.png" alt="Whiskey Ranch Bar &amp; Grill" width="200" height="251" loading="lazy" decoding="async"></picture>
           </a>
           <p>1112 Van Buren Avenue<br>Oxford, MS 38655</p>
           <p><a href="tel:+18446433855">(844) 643-3855</a></p>
@@ -247,7 +257,9 @@
           <p class="label label-on-dark">Explore</p>
           <ul class="footer-explore">
             <li><a href="menu">Menu</a></li>
+            <li><a href="drinks">Drinks</a></li>
             <li><a href="whiskey">Whiskey</a></li>
+            <li><a href="live-music">Live Music</a></li>
             <li><a href="about">Our Story</a></li>
             <li><a href="gallery">Gallery</a></li>
             <li><a href="location">Location &amp; Hours</a></li>
