@@ -22,9 +22,8 @@
 
   <link rel="preload" href="assets/fonts/bebas-neue-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/lora-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="assets/gallery/thumbs/hero-old-fashioned-splash.webp" type="image/webp" fetchpriority="high">
 
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261230">
 
   <script type="application/ld+json">
   {
@@ -151,7 +150,7 @@
         "name": "Does Whiskey Ranch have live music?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. There is live music every weekend on the Oxford Square."
+          "text": "Yes. There is live music every weekend, played on the stage under the lit Whiskey Ranch sign."
         }
       },
       {
@@ -159,7 +158,7 @@
         "name": "Do I need a reservation at Whiskey Ranch?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. Walk-ins are welcome every night we are open."
+          "text": "No. Walk-ins are welcome every night we are open, until 1:00am Monday through Saturday and 9:00pm on Sunday."
         }
       }
     ]
@@ -199,15 +198,17 @@
     <div class="hero-ghia-copy">
       <p class="label label-on-cream">Oxford, Mississippi</p>
       <h1>Whiskey Ranch<br>Bar &amp; Grill<br>in Oxford, MS</h1>
+      <p style="max-width:34em;font-size:1.05rem;color:var(--color-muted-on-cream);">Whiskey Ranch is a bar and grill at 1112 Van Buren Avenue on the Oxford Square, open until 1:00am Monday through Saturday and 9:00pm on Sunday. Bourbon starts at $12, beer at $5, and snacks at $8, with live music every weekend.</p>
       <p style="font-family:var(--font-display);font-size:1.6rem;letter-spacing:0.02em;text-transform:uppercase;color:var(--color-coral);margin-bottom:var(--space-16);">Come for a drink. Stay for the story.</p>
-      <p style="max-width:34em;font-size:1.05rem;color:var(--color-muted-on-cream);">Good bourbon, cold drinks, live music, and late nights: a favorite place out in the country, right in the heart of Oxford.</p>
       <div class="hero-actions">
         <a href="menu" class="btn btn-coral">View Our Menu</a>
         <a href="about" class="btn btn-outline-cream">Our Story</a>
         <a href="https://maps.google.com/?q=Whiskey+Ranch+1112+Van+Buren+Ave+Oxford+MS+38655" class="btn btn-outline-cream" target="_blank" rel="noopener">Get Directions</a>
       </div>
     </div>
-    <div class="hero-ghia-photo" role="img" aria-label="An old fashioned cocktail splashing at the Whiskey Ranch bar in Oxford, MS" style="background-image:url('assets/gallery/hero-old-fashioned-splash.jpg'); background-image:image-set(url('assets/gallery/thumbs/hero-old-fashioned-splash.webp') type('image/webp'), url('assets/gallery/hero-old-fashioned-splash.jpg') type('image/jpeg')); background-position: center 70%;"></div>
+    <div class="hero-ghia-photo">
+      <img src="assets/gallery/thumbs/hero-old-fashioned-splash.webp" srcset="assets/gallery/thumbs/600/hero-old-fashioned-splash.webp 600w, assets/gallery/thumbs/hero-old-fashioned-splash.webp 900w" sizes="(max-width: 900px) 100vw, 50vw" width="900" height="1349" fetchpriority="high" alt="Ice splashing into an amber drink with a lemon wedge on the wood bar top at Whiskey Ranch in Oxford, MS">
+    </div>
   </section>
 
   <div class="marquee-bar">
@@ -241,7 +242,7 @@
     <div class="container reveal">
       <p class="label label-on-cream text-center" style="display:block;">The Bar</p>
       <h2 class="text-center">What Does Whiskey Ranch Pour?</h2>
-      <p class="text-center narrow" style="margin-inline:auto;">The bourbon shelf runs from Penelope, Tin Cup, and Russell's up through Willett, Rebel Cask Strength, Jefferson's Ocean, and Booker's. Cold domestic beer is $5 and imported is $6, and the vodka and tequila lineups are on the menu too. Ask your bartender what's pouring tonight.</p>
+      <p class="text-center narrow" style="margin-inline:auto;">The bourbon list runs from Penelope, Tin Cup, and Russell's up through Willett, Rebel Cask Strength, Jefferson's Ocean, and Booker's. Cold domestic beer is $5 and imported is $6, and the vodka and tequila lineups are on the menu too. Ask your bartender what's pouring tonight.</p>
       <div class="circle-card-grid mt-lg">
         <div class="circle-card">
           <img class="circle-card-photo" src="assets/gallery/thumbs/600/cocktail-old-fashioned-close.webp" width="600" height="900" loading="lazy" decoding="async" alt="A dark drink over ice with a lemon wedge on the wood bar top">
@@ -278,17 +279,20 @@
         <div>
           <p class="label label-on-cream">Visit Us</p>
           <h2>When Is Whiskey Ranch Open?</h2>
-          <p>Whiskey Ranch is open Monday through Friday from 4:00pm to 1:00am, Saturday from 11:00am to 1:00am, and Sunday from 11:00am to 9:00pm. Walk-ins are welcome every night we're open, at 1112 Van Buren Avenue on the Oxford Square in Oxford, MS.</p>
-          <div class="hours-block on-cream">
-            <div class="hours-row"><span class="hours-day">Mon &ndash; Fri</span><span>4:00pm &ndash; 1:00am</span></div>
-            <div class="hours-row"><span class="hours-day">Saturday</span><span>11:00am &ndash; 1:00am</span></div>
-            <div class="hours-row"><span class="hours-day">Sunday</span><span>11:00am &ndash; 9:00pm</span></div>
-          </div>
+          <p>The bar opens at 4:00pm on weekdays and 11:00am on weekends. It closes at 1:00am every night but Sunday, when it closes at 9:00pm. Walk-ins are welcome.</p>
+          <table class="data-table hours-table">
+            <thead><tr><th scope="col">Day</th><th scope="col">Opens</th><th scope="col">Closes</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Mon to Fri</th><td>4:00pm</td><td>1:00am</td></tr>
+              <tr><th scope="row">Saturday</th><td>11:00am</td><td>1:00am</td></tr>
+              <tr><th scope="row">Sunday</th><td>11:00am</td><td>9:00pm</td></tr>
+            </tbody>
+          </table>
           <p class="mt-lg">1112 Van Buren Avenue<br>Oxford, MS 38655<br><a href="tel:+18446433855">(844) 643-3855</a></p>
           <a href="location" class="btn btn-outline-cream">Location &amp; Hours</a>
         </div>
         <div class="reveal reveal-2 framed-photo">
-          <img src="assets/gallery/thumbs/patio-oxford-square.webp" srcset="assets/gallery/thumbs/600/patio-oxford-square.webp 600w, assets/gallery/thumbs/patio-oxford-square.webp 900w" sizes="(max-width: 900px) 90vw, 520px" width="900" height="1349" loading="lazy" decoding="async" alt="Guests on the patio at Whiskey Ranch overlooking the Oxford Square">
+          <img src="assets/gallery/thumbs/patio-oxford-square.webp" srcset="assets/gallery/thumbs/600/patio-oxford-square.webp 600w, assets/gallery/thumbs/patio-oxford-square.webp 900w" sizes="(max-width: 900px) 90vw, 520px" width="900" height="1349" loading="lazy" decoding="async" alt="Three men holding whiskey bottles on the Whiskey Ranch patio, with the Oxford Square courthouse behind them">
         </div>
       </div>
     </div>
@@ -323,11 +327,11 @@
         </div>
         <div class="card">
           <h3>Does Whiskey Ranch have live music?</h3>
-          <p class="mb-0">Yes. There is live music every weekend on the Oxford Square.</p>
+          <p class="mb-0">Yes. There is live music every weekend, played on the stage under the lit Whiskey Ranch sign.</p>
         </div>
         <div class="card">
           <h3>Do I need a reservation at Whiskey Ranch?</h3>
-          <p class="mb-0">No. Walk-ins are welcome every night we are open.</p>
+          <p class="mb-0">No. Walk-ins are welcome every night we are open, until 1:00am Monday through Saturday and 9:00pm on Sunday.</p>
         </div>
       </div>
     </div>

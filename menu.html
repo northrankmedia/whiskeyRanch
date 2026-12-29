@@ -24,7 +24,7 @@
   <link rel="preload" href="assets/fonts/lora-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="assets/gallery/thumbs/bar-pour-martini.webp" type="image/webp" fetchpriority="high">
 
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261230">
 
   <script type="application/ld+json">
   {
@@ -140,7 +140,7 @@
           {
             "@type": "MenuItem",
             "name": "Mozzarella Sticks",
-            "description": "Hand battered mozzarella served with marinara & parmesan. 3 for 8 / 5 for 12"
+            "description": "Hand battered mozzarella served with marinara & parmesan. 3 for $8 / 5 for $12"
           }
         ]
       },
@@ -151,7 +151,7 @@
           {
             "@type": "MenuItem",
             "name": "Chicken Tenders",
-            "description": "In-house breaded tenders served with fries & honey mustard. 3 for 11 / 5 for 15"
+            "description": "In-house breaded tenders served with fries & honey mustard. 3 for $11 / 5 for $15"
           },
           {
             "@type": "MenuItem",
@@ -578,7 +578,7 @@
         "name": "How much does a beer cost at Whiskey Ranch?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Domestic beer is $5 and imported beer is $6. Vodka starts at $10, and bourbon and tequila start at $12."
+          "text": "Domestic beer is $5 and imported beer is $6. Vodka starts at $10, and bourbon and tequila start at $12. See the full lists for beer, vodka, and tequila and bourbon."
         }
       }
     ]
@@ -619,16 +619,17 @@
     <div class="page-banner-content">
       <p class="label label-on-dark">Menu</p>
       <h1>Bar Menu: Snacks &amp; A Full Bar</h1>
-      <p style="max-width:36em;font-size:1.05rem;">Hand-cut fries, breaded tenders, grilled cheese with an attitude, and a bourbon list deep enough to keep you at the bar all night.</p>
+      <p style="max-width:36em;font-size:1.05rem;">Food at Whiskey Ranch runs from $8 to $16: hand cut fries, in-house breaded tenders, a chicken sandwich, a sausage plate, and four grilled cheeses. Beer is $5 or $6, vodka starts at $10, and bourbon and tequila start at $12.</p>
     </div>
   </section>
 
   <section class="section section-cream">
     <div class="container narrow text-center reveal">
       <p class="label label-on-cream">Kitchen &amp; Bar</p>
-      <h2>Food, Beer &amp; Whiskey</h2>
+      <h2>What Is On The Whiskey Ranch Menu?</h2>
       <p>Start with hand cut loaded fries or truffle fries, split an order of hand battered mozzarella sticks, or go for the in-house breaded chicken tenders. The grilled cheese lineup runs from the Cuban Melt to The Magnificent, built with a fried egg, smoked gouda, and honey-sriracha sauce.</p>
       <p>Consuming raw or undercooked meat, poultry, seafood, shellfish, or eggs may increase your risk of foodborne illness, especially if you have certain medical conditions. Prices and availability subject to change.</p>
+      <p class="page-updated">Last updated <time datetime="2026-12-30">December 30, 2026</time></p>
     </div>
   </section>
 
@@ -638,97 +639,42 @@
 
 
         <div class="menu-section">
-          <p class="menu-section-title">Appetizers</p>
-
-          <div class="menu-item">
-            <div>
-              <span class="menu-item-name">Loaded Fries</span>
-              <span class="menu-item-desc">Hand cut fries, cheddar cheese, bacon bits, ranch &amp; green onions</span>
-            </div>
-            <span class="menu-item-price">14</span>
-          </div>
-
-          <div class="menu-item">
-            <div>
-              <span class="menu-item-name">Truffle Fries</span>
-              <span class="menu-item-desc">Hand cut fries, parmesan, truffle oil</span>
-            </div>
-            <span class="menu-item-price">14</span>
-          </div>
-
-          <div class="menu-item">
-            <div>
-              <span class="menu-item-name">Mozzarella Sticks</span>
-              <span class="menu-item-desc">Hand battered mozzarella served with marinara &amp; parmesan &middot; 3 for 8 / 5 for 12</span>
-            </div>
-            <span class="menu-item-price">8/12</span>
-          </div>
+          <table class="data-table price-table">
+            <caption><h3 class="menu-section-title">Appetizers</h3></caption>
+            <thead><tr><th scope="col">Item</th><th scope="col">Price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="menu-item-name">Loaded Fries</span><span class="menu-item-desc">Hand cut fries, cheddar cheese, bacon bits, ranch &amp; green onions</span></th><td>$14</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Truffle Fries</span><span class="menu-item-desc">Hand cut fries, parmesan, truffle oil</span></th><td>$14</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Mozzarella Sticks</span><span class="menu-item-desc">Hand battered mozzarella served with marinara &amp; parmesan</span></th><td>3 for $8<br>5 for $12</td></tr>
+            </tbody>
+          </table>
         </div>
 
 
         <div class="menu-section">
-          <p class="menu-section-title">Main Snacks</p>
-
-          <div class="menu-item">
-            <div>
-              <span class="menu-item-name">Chicken Tenders</span>
-              <span class="menu-item-desc">In-house breaded tenders served with fries &amp; honey mustard &middot; 3 for 11 / 5 for 15</span>
-            </div>
-            <span class="menu-item-price">11/15</span>
-          </div>
-
-          <div class="menu-item">
-            <div>
-              <span class="menu-item-name">Sausage Plate</span>
-              <span class="menu-item-desc">Country pleasin' sausage, cheddar, pepper jack, mozzarella with pickled onions, dijon mustard &amp; crackers</span>
-            </div>
-            <span class="menu-item-price">13</span>
-          </div>
-
-          <div class="menu-item">
-            <div>
-              <span class="menu-item-name">Chicken Sandwich</span>
-              <span class="menu-item-desc">Fried or grilled chicken breast topped with provolone, tomato &amp; lettuce, served with fries</span>
-            </div>
-            <span class="menu-item-price">15</span>
-          </div>
+          <table class="data-table price-table">
+            <caption><h3 class="menu-section-title">Main Snacks</h3></caption>
+            <thead><tr><th scope="col">Item</th><th scope="col">Price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="menu-item-name">Chicken Tenders</span><span class="menu-item-desc">In-house breaded tenders served with fries &amp; honey mustard</span></th><td>3 for $11<br>5 for $15</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Sausage Plate</span><span class="menu-item-desc">Country pleasin' sausage, cheddar, pepper jack, mozzarella with pickled onions, dijon mustard &amp; crackers</span></th><td>$13</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Chicken Sandwich</span><span class="menu-item-desc">Fried or grilled chicken breast topped with provolone, tomato &amp; lettuce, served with fries</span></th><td>$15</td></tr>
+            </tbody>
+          </table>
         </div>
 
 
         <div class="menu-section mb-0">
-          <p class="menu-section-title">Grilled Cheese</p>
-
-          <div class="menu-item">
-            <div>
-              <span class="menu-item-name">Bad Motherf*cker</span>
-              <span class="menu-item-desc">Three fried mozzarella sticks, bacon, cheddar, ranch dressing</span>
-            </div>
-            <span class="menu-item-price">16</span>
-          </div>
-
-          <div class="menu-item">
-            <div>
-              <span class="menu-item-name">The Magnificent</span>
-              <span class="menu-item-desc">Fried egg, smoked gouda, provolone, bacon, honey-sriracha sauce</span>
-            </div>
-            <span class="menu-item-price">16</span>
-          </div>
-
-          <div class="menu-item">
-            <div>
-              <span class="menu-item-name">More Cheese Please</span>
-              <span class="menu-item-desc">Mozzarella, provolone, pepper jack, cheddar</span>
-            </div>
-            <span class="menu-item-price">16</span>
-          </div>
-
-          <div class="menu-item">
-            <div>
-              <span class="menu-item-name">Cuban Melt</span>
-              <span class="menu-item-desc">Pulled pork, pickles, mustard, with melted swiss &amp; provolone</span>
-            </div>
-            <span class="menu-item-price">16</span>
-          </div>
+          <table class="data-table price-table">
+            <caption><h3 class="menu-section-title">Grilled Cheese</h3></caption>
+            <thead><tr><th scope="col">Item</th><th scope="col">Price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="menu-item-name">Bad Motherf*cker</span><span class="menu-item-desc">Three fried mozzarella sticks, bacon, cheddar, ranch dressing</span></th><td>$16</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">The Magnificent</span><span class="menu-item-desc">Fried egg, smoked gouda, provolone, bacon, honey-sriracha sauce</span></th><td>$16</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">More Cheese Please</span><span class="menu-item-desc">Mozzarella, provolone, pepper jack, cheddar</span></th><td>$16</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Cuban Melt</span><span class="menu-item-desc">Pulled pork, pickles, mustard, with melted swiss &amp; provolone</span></th><td>$16</td></tr>
+            </tbody>
+          </table>
         </div>
 
       </div>
@@ -738,9 +684,9 @@
   <section class="section section-cream">
     <div class="container narrow text-center reveal">
       <p class="label label-on-cream">The Bar</p>
-      <h2>Beer &amp; Liquor</h2>
+      <h2>What Does A Drink Cost At Whiskey Ranch?</h2>
       <p>Cold domestics and imports, a vodka wall with flavors for days, and a bourbon shelf built for sipping slow.</p>
-      <p>Bourbon starts at $12 with Penelope, Tin Cup, and Russell's, steps up through Willett and Rebel Cask Strength, and tops out with Jefferson's Ocean at $20 and Booker's at $40. Vodka runs from Broken Shed at $10 to Grey Goose at $13, and Western Son comes in seven flavors. Tequila is mostly $12, with 1942 at $50.</p>
+      <p>The bourbon list starts at $12 with Penelope, Tin Cup, and Russell's, steps up through Willett and Rebel Cask Strength, and tops out with Jefferson's Ocean at $20 and Booker's at $40. Vodka runs from Broken Shed at $10 to Grey Goose at $13, and Western Son comes in seven flavors. Tequila is mostly $12, with 1942 at $50.</p>
       <a href="whiskey" class="btn btn-coral">Bourbon &amp; Whiskey List</a>
       <a href="drinks" class="btn btn-outline-cream">Beer, Vodka &amp; Tequila</a>
     </div>
@@ -751,56 +697,75 @@
       <div class="card-flow">
 
         <div class="card reveal">
-          <p class="menu-section-title" style="text-align:left;font-size:1.2rem;">Domestics &middot; 5</p>
-          <div class="menu-item"><div><span class="menu-item-name">Michelob Ultra</span></div></div>
-          <div class="menu-item"><div><span class="menu-item-name">Miller Lite</span></div></div>
-          <div class="menu-item"><div><span class="menu-item-name">Coors Banquet</span></div></div>
-          <div class="menu-item mb-0"><div><span class="menu-item-name">Blue Moon</span></div></div>
+          <table class="data-table price-table is-left">
+            <caption><h3 class="menu-section-title">Domestic Beer</h3></caption>
+            <thead><tr><th scope="col">Item</th><th scope="col">Price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="menu-item-name">Michelob Ultra</span></th><td>$5</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Miller Lite</span></th><td>$5</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Coors Banquet</span></th><td>$5</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Blue Moon</span></th><td>$5</td></tr>
+            </tbody>
+          </table>
         </div>
 
         <div class="card reveal">
-          <p class="menu-section-title" style="text-align:left;font-size:1.2rem;">Imported &middot; 6</p>
-          <div class="menu-item"><div><span class="menu-item-name">Corona</span></div></div>
-          <div class="menu-item"><div><span class="menu-item-name">Dos Equis</span></div></div>
-          <div class="menu-item"><div><span class="menu-item-name">Heineken</span></div></div>
-          <div class="menu-item mb-0"><div><span class="menu-item-name">Stella</span></div></div>
+          <table class="data-table price-table is-left">
+            <caption><h3 class="menu-section-title">Imported Beer</h3></caption>
+            <thead><tr><th scope="col">Item</th><th scope="col">Price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="menu-item-name">Corona</span></th><td>$6</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Dos Equis</span></th><td>$6</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Heineken</span></th><td>$6</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Stella</span></th><td>$6</td></tr>
+            </tbody>
+          </table>
         </div>
 
         <div class="card reveal">
-          <p class="menu-section-title" style="text-align:left;font-size:1.2rem;">Vodka</p>
-          <div class="menu-item"><div><span class="menu-item-name">Broken Shed</span></div><span class="menu-item-price">10</span></div>
-          <div class="menu-item"><div><span class="menu-item-name">Tito's</span></div><span class="menu-item-price">11</span></div>
-          <div class="menu-item"><div><span class="menu-item-name">Ketel One</span></div><span class="menu-item-price">12</span></div>
-          <div class="menu-item"><div><span class="menu-item-name">Grey Goose</span></div><span class="menu-item-price">13</span></div>
-          <div class="menu-item mb-0">
-            <div>
-              <span class="menu-item-name">Western Son</span>
-              <span class="menu-item-desc">Flavors: lime, lemon, grapefruit, vanilla, strawberry, blueberry, watermelon</span>
-            </div>
-            <span class="menu-item-price">10</span>
-          </div>
+          <table class="data-table price-table is-left">
+            <caption><h3 class="menu-section-title">Vodka</h3></caption>
+            <thead><tr><th scope="col">Item</th><th scope="col">Price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="menu-item-name">Broken Shed</span></th><td>$10</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Tito's</span></th><td>$11</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Ketel One</span></th><td>$12</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Grey Goose</span></th><td>$13</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Western Son</span><span class="menu-item-desc">Flavors: lime, lemon, grapefruit, vanilla, strawberry, blueberry, watermelon</span></th><td>$10</td></tr>
+            </tbody>
+          </table>
         </div>
 
         <div class="card reveal">
-          <p class="menu-section-title" style="text-align:left;font-size:1.2rem;">Bourbon</p>
-          <div class="menu-item"><div><span class="menu-item-name">Penelope</span></div><span class="menu-item-price">12</span></div>
-          <div class="menu-item"><div><span class="menu-item-name">Tin Cup</span></div><span class="menu-item-price">12</span></div>
-          <div class="menu-item"><div><span class="menu-item-name">Russell's</span></div><span class="menu-item-price">12</span></div>
-          <div class="menu-item"><div><span class="menu-item-name">Willett</span></div><span class="menu-item-price">14</span></div>
-          <div class="menu-item"><div><span class="menu-item-name">Rebel Cask Strength</span></div><span class="menu-item-price">16</span></div>
-          <div class="menu-item"><div><span class="menu-item-name">Jefferson's Ocean</span></div><span class="menu-item-price">20</span></div>
-          <div class="menu-item mb-0"><div><span class="menu-item-name">Booker's</span></div><span class="menu-item-price">40</span></div>
+          <table class="data-table price-table is-left">
+            <caption><h3 class="menu-section-title">Bourbon</h3></caption>
+            <thead><tr><th scope="col">Item</th><th scope="col">Price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="menu-item-name">Penelope</span></th><td>$12</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Tin Cup</span></th><td>$12</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Russell's</span></th><td>$12</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Willett</span></th><td>$14</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Rebel Cask Strength</span></th><td>$16</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Jefferson's Ocean</span></th><td>$20</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Booker's</span></th><td>$40</td></tr>
+            </tbody>
+          </table>
         </div>
 
         <div class="card reveal">
-          <p class="menu-section-title" style="text-align:left;font-size:1.2rem;">Tequila</p>
-          <div class="menu-item"><div><span class="menu-item-name">Teramana</span></div><span class="menu-item-price">12</span></div>
-          <div class="menu-item"><div><span class="menu-item-name">Casamigos</span></div><span class="menu-item-price">12</span></div>
-          <div class="menu-item"><div><span class="menu-item-name">Patron Silver</span></div><span class="menu-item-price">12</span></div>
-          <div class="menu-item"><div><span class="menu-item-name">Coraz&oacute;n</span></div><span class="menu-item-price">12</span></div>
-          <div class="menu-item"><div><span class="menu-item-name">Espol&oacute;n</span></div><span class="menu-item-price">12</span></div>
-          <div class="menu-item"><div><span class="menu-item-name">Hornitos</span></div><span class="menu-item-price">12</span></div>
-          <div class="menu-item mb-0"><div><span class="menu-item-name">1942</span></div><span class="menu-item-price">50</span></div>
+          <table class="data-table price-table is-left">
+            <caption><h3 class="menu-section-title">Tequila</h3></caption>
+            <thead><tr><th scope="col">Item</th><th scope="col">Price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="menu-item-name">Teramana</span></th><td>$12</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Casamigos</span></th><td>$12</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Patron Silver</span></th><td>$12</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Coraz&oacute;n</span></th><td>$12</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Espol&oacute;n</span></th><td>$12</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">Hornitos</span></th><td>$12</td></tr>
+              <tr><th scope="row"><span class="menu-item-name">1942</span></th><td>$50</td></tr>
+            </tbody>
+          </table>
         </div>
 
       </div>

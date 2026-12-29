@@ -371,7 +371,10 @@ body.lightbox-locked { overflow: hidden; }
   background-size: cover;
   background-position: center;
   min-height: 340px;
+  position: relative;
+  overflow: hidden;
 }
+.hero-ghia-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 70%; }
 @media (max-width: 900px) {
   /* Headline + CTA first, not the photo: on mobile, making someone scroll
      past a full-screen image before they see what the place is (or the
@@ -440,6 +443,8 @@ body.lightbox-locked { overflow: hidden; }
   background-color: var(--color-burgundy);
   min-height: 540px;
 }
+.story-split-photo.has-img { position: relative; }
+.story-split-photo.has-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 @media (max-width: 900px) {
   .story-split { grid-template-columns: 1fr; }
   .story-split-copy { padding: var(--space-48) var(--space-24); order: 2; }
@@ -696,6 +701,24 @@ img.circle-card-photo { height: auto; object-fit: cover; }
    burgundy liquor-menu section. Inheriting the item's own text color at
    reduced opacity works on light and dark alike. */
 .menu-item-desc { font-style: italic; color: inherit; opacity: 0.7; font-size: 0.88rem; display: block; margin-top: 0.15em; }
+/* Real tables for prices and hours. Two or three short columns, so they fit
+   a 375px screen without sideways scrolling. */
+.data-table { width: 100%; border-collapse: collapse; font-family: var(--font-body); }
+.data-table caption { padding: 0; }
+.data-table caption .menu-section-title { margin-bottom: var(--space-16); }
+.data-table.is-left caption { text-align: left; }
+.data-table.is-left .menu-section-title { text-align: left; font-size: 1.2rem; }
+.data-table th, .data-table td { padding: 0.9em 0; vertical-align: baseline; text-align: left; font-weight: 400; border-bottom: 1px dashed var(--color-border-on-cream); }
+.data-table tbody tr:last-child > * { border-bottom: none; }
+.data-table thead th { padding: 0 0 0.6em; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; opacity: 0.8; }
+.data-table td { font-weight: 700; font-size: 0.95rem; white-space: nowrap; }
+.price-table th:last-child, .price-table td { text-align: right; padding-left: var(--space-16); }
+.hours-table { margin-bottom: var(--space-24); }
+.hours-table tbody th { font-weight: 700; }
+.hours-table th + th, .hours-table td { padding-left: var(--space-16); }
+.section-dark .hours-table { max-width: 420px; margin: var(--space-24) auto 0; }
+.section-dark .hours-table th, .section-dark .hours-table td { border-bottom-color: var(--color-border-on-dark); }
+.page-updated { font-size: 0.85rem; opacity: 0.8; margin: var(--space-16) 0 0; }
 .menu-item-price { font-family: var(--font-body); font-weight: 700; font-size: 0.95rem; white-space: nowrap; }
 
 /* ==========================================================================
