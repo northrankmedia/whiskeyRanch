@@ -466,6 +466,7 @@ body.lightbox-locked { overflow: hidden; }
   background-position: center;
   margin-bottom: var(--space-16);
 }
+img.circle-card-photo { height: auto; object-fit: cover; }
 .circle-card-name {
   font-family: var(--font-body);
   font-weight: 700;
